@@ -1,0 +1,22 @@
+.title {
+    font-size: $title-font;
+    font-weight: 600;
+}
+
+@media screen and (max-width: 1024px) {
+    .title {
+        font-size: 2.1875rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .title {
+        font-size: 1.875rem;
+    }
+}
+
+@media screen and (max-width: 678px) {
+    .title {
+        font-size: 1.5625rem;
+    }
+}
